@@ -3,7 +3,6 @@ EX DASHBOARD CITTA'
  *
  */
 
-
 //Funzione asincrona che riceve una città come input e recupera simultaneamente
 // 1)Nome completo della città e paese
 // 2)Meteo attuale
@@ -40,7 +39,7 @@ const getDashboardData = async (query) => {
 }
 
 
-getDashboardData('vienna')
+getDashboardData('london')
     .then(data => {
         console.log('Dasboard data:', data);
         console.log(
